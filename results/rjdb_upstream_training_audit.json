@@ -1,0 +1,26 @@
+{
+  "sha256": "ad719d414b134a88b1b9a0a5071ec73587683f3a423e3c941d6aa06c4b452b5a",
+  "bytes": 172302421,
+  "triplets": 50000,
+  "unique_documents_by_field": {
+    "Job-Description": 50000,
+    "Resume-matched": 50000,
+    "Resume-unmatched": 50000
+  },
+  "missing_or_empty_fields": {
+    "Job-Description": 0,
+    "Resume-matched": 0,
+    "Resume-unmatched": 0
+  },
+  "exact_text_overlap_with_github_releases": {
+    "dev": {
+      "job_texts": 0,
+      "resume_texts": 0
+    },
+    "test": {
+      "job_texts": 0,
+      "resume_texts": 0
+    }
+  },
+  "used_in_experiment": false
+}

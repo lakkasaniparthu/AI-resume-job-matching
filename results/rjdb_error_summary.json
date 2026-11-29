@@ -1,0 +1,51 @@
+{
+  "test_triplets": 1000,
+  "test_length_order": {
+    "matched_longer": 845,
+    "unmatched_longer": 137,
+    "equal": 18
+  },
+  "test_preference_if_always_choosing_the_longer_resume": 0.854,
+  "logistic_minus_keyword_paired_preference": 0.026,
+  "logistic_minus_keyword_95_percent_group_bootstrap_ci": [
+    0.0085,
+    0.0425
+  ],
+  "by_method": {
+    "Keyword": {
+      "matched_wins": 891,
+      "ties": 10,
+      "unmatched_wins": 99,
+      "median_word_difference_when_matched_wins": 14.0,
+      "median_word_difference_when_unmatched_wins": 8.0
+    },
+    "Logistic regression": {
+      "matched_wins": 922,
+      "ties": 0,
+      "unmatched_wins": 78,
+      "median_word_difference_when_matched_wins": 14.0,
+      "median_word_difference_when_unmatched_wins": 3.0
+    },
+    "Random": {
+      "matched_wins": 465,
+      "ties": 0,
+      "unmatched_wins": 535,
+      "median_word_difference_when_matched_wins": 13.0,
+      "median_word_difference_when_unmatched_wins": 13.0
+    },
+    "Sentence-BERT": {
+      "matched_wins": 804,
+      "ties": 0,
+      "unmatched_wins": 196,
+      "median_word_difference_when_matched_wins": 15.0,
+      "median_word_difference_when_unmatched_wins": 5.0
+    },
+    "TF-IDF": {
+      "matched_wins": 865,
+      "ties": 0,
+      "unmatched_wins": 135,
+      "median_word_difference_when_matched_wins": 14.0,
+      "median_word_difference_when_unmatched_wins": 9.0
+    }
+  }
+}

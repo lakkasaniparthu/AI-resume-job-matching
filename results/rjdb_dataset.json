@@ -1,0 +1,70 @@
+{
+  "revision": "5a8e7069f7dfc1f26ded969340ab4a1648fb0c7f",
+  "source_files": {
+    "dev": {
+      "file_sha256": "5fa1b661f843b7774ee531d1f740273608b17506e22e640fc18bb595f54ad902",
+      "rows": 2454,
+      "missing_or_empty_fields": {
+        "Job-Description": 0,
+        "Resume-matched": 0,
+        "Resume-unmatched": 0
+      },
+      "excluded_missing_rows": 0,
+      "unique_jobs": 2454,
+      "unique_matched_resumes": 2454,
+      "unique_unmatched_resumes": 2454,
+      "unique_resumes_either_role": 4908
+    },
+    "test": {
+      "file_sha256": "82a1ca9db0785aff0aaa6990765ba95f83ca43ff91d03c04c97026f28ac0e016",
+      "rows": 1000,
+      "missing_or_empty_fields": {
+        "Job-Description": 0,
+        "Resume-matched": 0,
+        "Resume-unmatched": 0
+      },
+      "excluded_missing_rows": 0,
+      "unique_jobs": 1000,
+      "unique_matched_resumes": 1000,
+      "unique_unmatched_resumes": 1000,
+      "unique_resumes_either_role": 2000
+    }
+  },
+  "split_audit": {
+    "seed": 746,
+    "five_token_shingle_jaccard_threshold": 0.8,
+    "exact_duplicate_triplets_excluded": 0,
+    "identical_matched_unmatched_excluded": 0,
+    "conflicting_exact_pairs": 0,
+    "conflicting_triplets_excluded": 0,
+    "dev_triplets_removed_for_test_group_overlap": 0,
+    "job_text_groups_audit": {
+      "exact_repeated_documents": 0,
+      "near_duplicate_text_pairs": 0
+    },
+    "resume_text_groups_audit": {
+      "exact_repeated_documents": 0,
+      "near_duplicate_text_pairs": 10
+    },
+    "partitions": {
+      "train": {
+        "triplets": 1963,
+        "positive_pairs": 1963,
+        "negative_pairs": 1963,
+        "groups": 1963
+      },
+      "validation": {
+        "triplets": 491,
+        "positive_pairs": 491,
+        "negative_pairs": 491,
+        "groups": 491
+      },
+      "test": {
+        "triplets": 1000,
+        "positive_pairs": 1000,
+        "negative_pairs": 1000,
+        "groups": 1000
+      }
+    }
+  }
+}

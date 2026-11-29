@@ -1,0 +1,21 @@
+triplet,method,matched_score,unmatched_score,margin,pair_credit,tied,case
+test:0001,Keyword,0.223021583,0.201438849,0.021582734,1.000000000,False,"Keyword correct, semantic incorrect"
+test:0001,TF-IDF,0.348449367,0.343685998,0.004763369,1.000000000,False,"Keyword correct, semantic incorrect"
+test:0001,Sentence-BERT,0.607643187,0.616205692,-0.008562505,0.000000000,False,"Keyword correct, semantic incorrect"
+test:0001,Logistic regression,0.581304283,0.534235726,0.047068557,1.000000000,False,"Keyword correct, semantic incorrect"
+test:0001,Random,0.531055445,0.384022011,0.147033434,1.000000000,False,"Keyword correct, semantic incorrect"
+test:0007,Keyword,0.196581197,0.203539823,-0.006958626,0.000000000,False,"Semantic correct, keyword incorrect"
+test:0007,TF-IDF,0.356067516,0.383184082,-0.027116566,0.000000000,False,"Semantic correct, keyword incorrect"
+test:0007,Sentence-BERT,0.836351275,0.794889629,0.041461647,1.000000000,False,"Semantic correct, keyword incorrect"
+test:0007,Logistic regression,0.740996918,0.728026744,0.012970174,1.000000000,False,"Semantic correct, keyword incorrect"
+test:0007,Random,0.467520879,0.258436870,0.209084008,1.000000000,False,"Semantic correct, keyword incorrect"
+test:0010,Keyword,0.189873418,0.220858896,-0.030985478,0.000000000,False,Both incorrect
+test:0010,TF-IDF,0.224619394,0.234043419,-0.009424025,0.000000000,False,Both incorrect
+test:0010,Sentence-BERT,0.729793787,0.767817855,-0.038024068,0.000000000,False,Both incorrect
+test:0010,Logistic regression,0.581616640,0.694973939,-0.113357299,0.000000000,False,Both incorrect
+test:0010,Random,0.212743449,0.897680365,-0.684936916,0.000000000,False,Both incorrect
+test:0003,Keyword,0.175257732,0.100840336,0.074417396,1.000000000,False,Both correct
+test:0003,TF-IDF,0.348685240,0.151043703,0.197641537,1.000000000,False,Both correct
+test:0003,Sentence-BERT,0.475171655,0.449487120,0.025684536,1.000000000,False,Both correct
+test:0003,Logistic regression,0.325499189,0.130805816,0.194693374,1.000000000,False,Both correct
+test:0003,Random,0.489255813,0.780512897,-0.291257084,0.000000000,False,Both correct

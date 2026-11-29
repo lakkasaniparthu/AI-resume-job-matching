@@ -1,0 +1,59 @@
+{
+  "validated_methods": [
+    "Keyword",
+    "TF-IDF",
+    "Sentence-BERT",
+    "Logistic regression"
+  ],
+  "recomputed_validation_thresholds": {
+    "Keyword": 0.1796875,
+    "TF-IDF": 0.2965389741292873,
+    "Sentence-BERT": 0.6421939134597778,
+    "Logistic regression": 0.5361027561156089
+  },
+  "random_fixed_threshold": 0.5,
+  "exact_document_overlap_across_partitions": 0,
+  "shared_duplicate_group_membership_across_partitions": 0,
+  "target_construction": "Released matched/unmatched role produces y only. Models consume cleaned texts.",
+  "logistic_features": [
+    "Keyword",
+    "TF-IDF",
+    "Sentence-BERT"
+  ],
+  "length_baseline_feature": "Whitespace-delimited r\u00e9sum\u00e9 token count after identical text cleaning",
+  "length_baseline": {
+    "accuracy": 0.6045,
+    "precision": 0.5992402659069326,
+    "recall": 0.631,
+    "f1": 0.6147101802240623,
+    "macro_f1": 0.6042220649451077,
+    "roc_auc": 0.6428599999999999,
+    "pair_preference": 0.854,
+    "ndcg_at_2": 0.9461157440214328,
+    "pair_ci_low": 0.8315,
+    "pair_ci_high": 0.8750125,
+    "pairs_tied": 18,
+    "confusion_matrix": [
+      [
+        578,
+        422
+      ],
+      [
+        369,
+        631
+      ]
+    ],
+    "validation_threshold": 86.0,
+    "test_score_seconds": 0.007445200000802288
+  },
+  "score_length_spearman": {
+    "matched_score_vs_words": 0.1768306016716818,
+    "unmatched_score_vs_words": 0.35454596978834824,
+    "score_margin_vs_word_difference": 0.4424659240458937
+  },
+  "logistic_minus_length_pair_preference": 0.068,
+  "logistic_minus_length_pair_preference_95_percent_ci": [
+    0.044,
+    0.0925
+  ]
+}

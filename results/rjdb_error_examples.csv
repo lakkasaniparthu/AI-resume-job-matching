@@ -1,0 +1,5 @@
+case,triplet,job_words,matched_words,unmatched_words,distinct_job_terms_shared_with_matched,distinct_job_terms_shared_with_unmatched,present_in_matched_only,present_in_unmatched_only
+"Keyword correct, semantic incorrect",test:0001,250,88,83,31,28,3,0
+"Semantic correct, keyword incorrect",test:0007,146,108,98,23,23,3,3
+Both incorrect,test:0010,213,146,173,30,36,9,15
+Both correct,test:0003,141,65,84,17,12,6,1

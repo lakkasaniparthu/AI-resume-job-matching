@@ -1,0 +1,160 @@
+{
+  "source_revision": "5a8e7069f7dfc1f26ded969340ab4a1648fb0c7f",
+  "seed": 746,
+  "bootstrap_draws": 2000,
+  "semantic_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "semantic_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "configured_chunk_tokens": 220,
+  "active_chunk_tokens": 220,
+  "overlap_tokens": 30,
+  "batch_size": 32,
+  "cpu_threads": 4,
+  "test_documents_requiring_multiple_chunks": 538,
+  "maximum_test_document_chunks": 3,
+  "test_pair_counts": {
+    "pairs": 2000,
+    "triplets": 1000
+  },
+  "tuning_objective": "validation macro F1, prefer the largest threshold on a tie",
+  "paired_tie_tolerance": 1e-07,
+  "test_scoring_seconds_exclude_model_loading_and_fitting": true,
+  "prep_seconds": {
+    "split_grouping": 3.2130461999913678,
+    "tfidf_fit": 1.215763899963349,
+    "semantic_model_load": 11.452834099996835,
+    "logistic_fit": 0.014935799990780652
+  },
+  "error_case_counts": {
+    "Keyword correct, semantic incorrect": 156,
+    "Semantic correct, keyword incorrect": 63,
+    "Both incorrect": 36,
+    "Both correct": 735
+  },
+  "metrics": {
+    "Keyword": {
+      "accuracy": 0.636,
+      "precision": 0.630019120458891,
+      "recall": 0.659,
+      "f1": 0.6441837732160313,
+      "macro_f1": 0.6358073420839624,
+      "roc_auc": 0.688687,
+      "pair_preference": 0.896,
+      "ndcg_at_2": 0.9616166943714316,
+      "pair_ci_low": 0.8765,
+      "pair_ci_high": 0.915,
+      "pairs_tied": 10,
+      "confusion_matrix": [
+        [
+          613,
+          387
+        ],
+        [
+          341,
+          659
+        ]
+      ],
+      "validation_threshold": 0.1796875,
+      "test_score_seconds": 0.21996879996731877
+    },
+    "TF-IDF": {
+      "accuracy": 0.6085,
+      "precision": 0.6090452261306533,
+      "recall": 0.606,
+      "f1": 0.6075187969924812,
+      "macro_f1": 0.608497553109707,
+      "roc_auc": 0.660255,
+      "pair_preference": 0.865,
+      "ndcg_at_2": 0.9501755167321467,
+      "pair_ci_low": 0.844,
+      "pair_ci_high": 0.886,
+      "pairs_tied": 0,
+      "confusion_matrix": [
+        [
+          611,
+          389
+        ],
+        [
+          394,
+          606
+        ]
+      ],
+      "validation_threshold": 0.2965389741292873,
+      "test_score_seconds": 0.5197578999213874
+    },
+    "Sentence-BERT": {
+      "accuracy": 0.5955,
+      "precision": 0.5792531120331951,
+      "recall": 0.698,
+      "f1": 0.6331065759637188,
+      "macro_f1": 0.5912050985668176,
+      "roc_auc": 0.648096,
+      "pair_preference": 0.804,
+      "ndcg_at_2": 0.9276622317000057,
+      "pair_ci_low": 0.78,
+      "pair_ci_high": 0.829,
+      "pairs_tied": 0,
+      "confusion_matrix": [
+        [
+          493,
+          507
+        ],
+        [
+          302,
+          698
+        ]
+      ],
+      "validation_threshold": 0.6421939134597778,
+      "test_score_seconds": 83.29376180004328
+    },
+    "Logistic regression": {
+      "accuracy": 0.6545,
+      "precision": 0.6555891238670695,
+      "recall": 0.651,
+      "f1": 0.6532865027596588,
+      "macro_f1": 0.6544957675731529,
+      "roc_auc": 0.720771,
+      "pair_preference": 0.922,
+      "ndcg_at_2": 0.9712125207785738,
+      "pair_ci_low": 0.905,
+      "pair_ci_high": 0.939,
+      "pairs_tied": 0,
+      "confusion_matrix": [
+        [
+          658,
+          342
+        ],
+        [
+          349,
+          651
+        ]
+      ],
+      "validation_threshold": 0.5361027561156089,
+      "test_score_seconds": 84.03439970000181
+    },
+    "Random": {
+      "accuracy": 0.484,
+      "precision": 0.48412698412698413,
+      "recall": 0.488,
+      "f1": 0.4860557768924303,
+      "macro_f1": 0.4839917438679019,
+      "roc_auc": 0.472468,
+      "pair_preference": 0.465,
+      "ndcg_at_2": 0.8025474181607298,
+      "pair_ci_low": 0.435,
+      "pair_ci_high": 0.495,
+      "pairs_tied": 0,
+      "confusion_matrix": [
+        [
+          480,
+          520
+        ],
+        [
+          512,
+          488
+        ]
+      ],
+      "validation_threshold": 0.5,
+      "test_score_seconds": 2.2499938495457172e-05
+    }
+  }
+}
