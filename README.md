@@ -1,4 +1,4 @@
-# CS 746 / PDS — AI Résumé–Job Matching System
+# CS 746 / PDS — AI Resume–Job Matching System
 
 This project compares keyword overlap, TF-IDF cosine, Sentence-BERT cosine, and logistic regression on the synthetic Resume–Job Description Benchmark (RJDB). A local Streamlit app uses the same methods to rank job descriptions entered by a job seeker.
 
