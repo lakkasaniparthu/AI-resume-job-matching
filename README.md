@@ -26,11 +26,22 @@ If bare python resolves to a Windows Store alias, use the full path to an instal
 .\.venv\Scripts\python.exe -m src.rjdb_error_analysis
 .\.venv\Scripts\python.exe -m src.rjdb_final_audit
 .\.venv\Scripts\python.exe -m src.rjdb_figures
-.\.venv\Scripts\python.exe -m src.rjdb_notebook
 .\.venv\Scripts\python.exe -m unittest discover -s tests -p "test_*.py"
 ~~~
 
-The downloader checks the two pinned JSONL files against SHA-256. The optional larger training file from the publisher is outside the primary run. The first experiment run downloads the pinned all-MiniLM-L6-v2 model. Scoring all partitions takes several minutes on the tested CPU. Raw files and fitted artifacts remain local. To inspect the executed notebook, open notebooks/01_rjdb_experiment.ipynb and select .venv in VS Code or another Jupyter editor.
+The downloader checks the two pinned JSONL files against SHA-256. The optional larger training file from the publisher is outside the primary run. The first experiment run downloads the pinned all-MiniLM-L6-v2 model. Scoring all partitions takes several minutes on the tested CPU. Raw files and fitted artifacts remain local.
+
+## Run the analysis notebook
+
+After setup, run the RJDB downloader above. Open [the executed notebook](notebooks/01_rjdb_experiment.ipynb) in VS Code with the Python and Jupyter extensions. Select the project’s `.venv` kernel, then choose **Restart Kernel and Run All Cells**. The notebook loads the checksummed source, runs EDA, recreates the splits, scores all three partitions, and fits logistic regression in memory. The final cell checks the split, metrics, and confusion matrices against the committed results. The first run needs access to the pinned encoder download and may take several minutes on CPU.
+
+To regenerate the executed notebook from the same cell definitions in PowerShell:
+
+~~~powershell
+.\.venv\Scripts\python.exe -m src.rjdb_notebook
+~~~
+
+The notebook can run directly after the data download. It uses the published result files only to verify its final numbers.
 
 ## Launch the app
 
